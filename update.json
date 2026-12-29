@@ -1,0 +1,9 @@
+{
+  "versionName": "0.21",
+  "versionCode": 21,
+  "notes": "App 内更新：每天打开自动检查新版，App 内下载覆盖安装；导入页「应用更新」卡片手动检查。",
+  "apkUrl": "https://github.com/wbinice/playlist-hub/releases/download/v0.21/playlist-hub-v0.21.apk",
+  "size": 2965811,
+  "sha256": "b90ab7a6cc0f3fb18c90f275007c7cdc21cd7f07032f4ff78c4a93f22df4a2e6",
+  "htmlUrl": "https://github.com/wbinice/playlist-hub/releases/tag/v0.21"
+}
